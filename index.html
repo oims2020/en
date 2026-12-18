@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مراجعة اختبار اللغة الإنجليزية | الوحدات 3 و4 و5 + التوسعة (ص 22–57)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="exam-badge">📘 مراجعة شاملة لمنهج Super Goal 3 — ثالث متوسط</div>
+      <h1>المراجعة الشاملة: Super Goal 3 (الوحدات 3 و4 و5 + التوسعة)</h1>
+      <p class="subtitle">تغطية كاملة من صفحة <strong>22</strong> إلى صفحة <strong>57</strong>: الكلمات، القواعد، التمارين التفاعلية، و4 اختبارات شاملة (40 سؤالاً لكل اختبار)</p>
+      <div class="scope-pills">
+        <span class="pill">Unit 3: When Are You Traveling? (ص 22–31)</span>
+        <span class="pill">Unit 4: What Do I Need to Buy? (ص 32–41)</span>
+        <span class="pill">Expansion Units 1–4: Water for Life (ص 42–47)</span>
+        <span class="pill">Unit 5: Since When? (ص 48–57)</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="أقسام المراجعة">
+    <div class="container nav-inner">
+      <button class="nav-btn active" data-tab="vocab">📚 الكلمات والمفردات</button>
+      <button class="nav-btn" data-tab="grammar">📖 القواعد والأمثلة</button>
+      <button class="nav-btn" data-tab="unit5">✨ الوحدة 5: Since When?</button>
+      <button class="nav-btn" data-tab="tests">📝 الاختبارات (4 × 40 سؤال)</button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- ==================== VOCABULARY TAB ==================== -->
+    <section id="tab-vocab" class="tab-panel active">
+      <div class="section-header">
+        <div>
+          <h2>📚 أهم الكلمات والمفردات (Vocabulary)</h2>
+          <p class="muted">جميع المفردات الأساسية للوحدة 3، الوحدة 4، قسم التوسعة، والوحدة 5 (Since When?) مع النطق التقريبي، نوع الكلمة، المعنى، ومثال تطبيقي.</p>
+        </div>
+        <div class="vocab-controls">
+          <input type="search" id="vocab-search" placeholder="ابحث عن كلمة بالإنجليزية أو العربية..." aria-label="بحث عن كلمة">
+          <select id="vocab-filter" aria-label="تصفية حسب الوحدة">
+            <option value="all">كل الوحدات</option>
+            <option value="unit3">Unit 3: السفر والمطار</option>
+            <option value="unit4">Unit 4: الطعام والتسوق</option>
+            <option value="expansion">Expansion: الماء والحياة (Water for Life)</option>
+            <option value="unit5">Unit 5: Since When? (الاختراعات والتقنية)</option>
+          </select>
+          <select id="vocab-pos-filter" aria-label="تصفية حسب نوع الكلمة">
+            <option value="all">كل الأنواع</option>
+            <option value="noun">اسم (Noun)</option>
+            <option value="verb">فعل (Verb)</option>
+            <option value="adjective">صفة (Adjective)</option>
+            <option value="expression">تعبير / مصطلح (Phrase / Idiom)</option>
+          </select>
+          <button type="button" id="vocab-review-btn" class="btn btn-secondary">🧠 وضع المراجعة (اختبار الحفظ)</button>
+        </div>
+      </div>
+
+      <div id="vocab-count" class="count-bar"></div>
+      <div id="vocab-grid" class="vocab-grid"></div>
+    </section>
+
+    <!-- ==================== GRAMMAR TAB ==================== -->
+    <section id="tab-grammar" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>📖 شرح القواعد والأمثلة والتمارين (Grammar &amp; Practice)</h2>
+          <p class="muted">شرح مركز ومتكامل لقواعد الوحدات 3 و4 و5 والتوسعة، مع جداول مقارنة، الأخطاء الشائعة، وتمارين تفاعلية فورية التصحيح.</p>
+        </div>
+        <div class="grammar-filter-pills">
+          <button class="filter-chip active" data-gfilter="all">الكل</button>
+          <button class="filter-chip" data-gfilter="unit3">قواعد Unit 3</button>
+          <button class="filter-chip" data-gfilter="unit4">قواعد Unit 4</button>
+          <button class="filter-chip" data-gfilter="expansion">ملخص التوسعة (ص 42–47)</button>
+          <button class="filter-chip" data-gfilter="unit5">قواعد Unit 5 (ص 48–57)</button>
+        </div>
+      </div>
+
+      <div id="grammar-container" class="grammar-list"></div>
+    </section>
+
+    <!-- ==================== UNIT 5 HUB TAB ==================== -->
+    <section id="tab-unit5" class="tab-panel">
+      <div class="unit5-hero-card">
+        <div class="unit5-hero-top">
+          <div>
+            <span class="vocab-unit-tag unit5">Super Goal 3 • Pages 48–57</span>
+            <h2>✨ الوحدة الخامسة: Unit 5 — Since When?</h2>
+            <p class="muted">دليل متكامل للوحدة الخامسة (الاختراعات والتقنية وتاريخ المؤثرات البصرية) مع أهداف الوحدة، المفردات بالنطق، القواعد الخمس، التمارين المتنوعة، واختبار الـ 40 سؤالاً.</p>
+          </div>
+          <div class="unit5-quick-actions">
+            <button type="button" class="btn btn-primary" data-jump-vocab="unit5">📚 مفردات Unit 5</button>
+            <button type="button" class="btn btn-secondary" data-jump-grammar="unit5">📖 قواعد وتمارين Unit 5</button>
+            <button type="button" class="btn btn-success" data-jump-test="test4">📝 اختبار Unit 5 (40 سؤالاً)</button>
+          </div>
+        </div>
+
+        <div class="unit5-objectives-grid">
+          <div class="obj-card">
+            <div class="obj-icon">💡</div>
+            <div>
+              <h3 class="ltr">Talk about inventions</h3>
+              <p class="muted">التحدث عن الاختراعات والأجهزة التقنية ومتى ظهرت وتطورت.</p>
+            </div>
+          </div>
+          <div class="obj-card">
+            <div class="obj-icon">⚡</div>
+            <div>
+              <h3 class="ltr">Express actions that have happened recently</h3>
+              <p class="muted">التعبير عن أحداث وقعت حديثاً أو لها أثر واضح في الحاضر.</p>
+            </div>
+          </div>
+          <div class="obj-card">
+            <div class="obj-icon">⏳</div>
+            <div>
+              <h3 class="ltr">Express actions that began in the past and continue into the present</h3>
+              <p class="muted">التعبير عن أحداث بدأت في الماضي وما زالت مستمرة حتى الآن باستخدام for و since.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="unit5-lessons-grid">
+        <article class="lesson-mini-card">
+          <h4>📄 ص 48–49: Listen &amp; Discuss + Quick Check</h4>
+          <p>تاريخ الاختراعات اليومية: المطبعة، الموقد والميكروويف (1946)، الهواتف الخلوية (The Brick)، الحواسيب، الكاميرا الرقمية، وبطاقات الائتمان.</p>
+        </article>
+        <article class="lesson-mini-card">
+          <h4>📘 ص 50–51: Grammar</h4>
+          <p>المضارع التام (Present Perfect)، الفرق بينه وبين الماضي البسيط، استخدام For و Since، والسؤال بـ How long.</p>
+        </article>
+        <article class="lesson-mini-card">
+          <h4>💬 ص 52–53: Context, Pronunciation &amp; Conversation</h4>
+          <p>اختصار have في النطق (How've / Where've)، ومحادثة فادي وعدنان وتعبيرات: Long time no see و What have you been up to?</p>
+        </article>
+        <article class="lesson-mini-card">
+          <h4>🎬 ص 54–57: Reading, Writing &amp; Passive Voice</h4>
+          <p>قراءة A History of Special Effects (الأخوان لوميير، ميلييس، King Kong، Star Wars، CGI)، والربط بالضمائر، والمبني للمجهول في 3 أزمنة.</p>
+        </article>
+      </div>
+
+      <div class="unit5-sub-section">
+        <div class="section-header">
+          <div>
+            <h3>📚 مراجعة سريعة لمفردات الوحدة الخامسة</h3>
+            <p class="muted">يمكنك البحث والفلترة واختبار الحفظ من تبويب الكلمات، أو استعراض جميع كلمات الوحدة هنا مباشرة.</p>
+          </div>
+          <button type="button" class="btn btn-secondary" data-jump-vocab="unit5">فتح صفحة المفردات والبحث الكامل ↗</button>
+        </div>
+        <div id="unit5-vocab-preview" class="vocab-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTS TAB ==================== -->
+    <section id="tab-tests" class="tab-panel">
+      <div class="tests-hub">
+        <div class="section-header">
+          <div>
+            <h2>📝 الاختبارات التفاعلية (كل اختبار 40 سؤالاً)</h2>
+            <p class="muted">اختر الاختبار ونمط الحل: <strong>وضع التدريب</strong> (يظهر الشرح فوراً بعد كل إجابة) أو <strong>وضع الاختبار الحقيقي</strong> (تصحيح نهائي ودرجة من 40).</p>
+          </div>
+        </div>
+
+        <div class="test-cards" id="test-selector">
+          <div class="test-card active" data-test="test1">
+            <div class="test-card-badge">الاختبار 1 • 40 سؤال</div>
+            <h3>اختبار الوحدة 3 + التوسعة</h3>
+            <p>السفر والمطار، المضارع المستمر للمستقبل، will / going to، جمل الوقت (Time Clauses)، حروف الجر، ومصدر الغرض.</p>
+            <button class="btn btn-primary start-test-btn" data-test="test1">ابدأ الاختبار الأول</button>
+          </div>
+          <div class="test-card" data-test="test2">
+            <div class="test-card-badge">الاختبار 2 • 40 سؤال</div>
+            <h3>اختبار الوحدة 4 + التوسعة</h3>
+            <p>الطعام والعبوات، المعدود وغير المعدود، a few / a little / many / much، الضمائر غير المحددة والانعكاسية، because / so.</p>
+            <button class="btn btn-primary start-test-btn" data-test="test2">ابدأ الاختبار الثاني</button>
+          </div>
+          <div class="test-card" data-test="test4">
+            <div class="test-card-badge unit5-badge">الاختبار 3 • الوحدة 5 • 40 سؤال</div>
+            <h3>اختبار الوحدة 5: Since When?</h3>
+            <p>المضارع التام، الفرق مع الماضي البسيط، For / Since، How long، المبني للمجهول (3 أزمنة)، ومفردات الاختراعات والمؤثرات البصرية (ص 48–57).</p>
+            <button class="btn btn-primary start-test-btn" data-test="test4">ابدأ اختبار الوحدة 5</button>
+          </div>
+          <div class="test-card" data-test="test3">
+            <div class="test-card-badge">الاختبار النهائي الشامل • 40 سؤال</div>
+            <h3>الاختبار التجريبي النهائي الشامل</h3>
+            <p>محاكاة كاملة للاختبار النهائي من ص 22 إلى ص 57 (الوحدات 3 و4 و5 والتوسعة: مفردات + قواعد + تراكيب + مواقف).</p>
+            <button class="btn btn-primary start-test-btn" data-test="test3">ابدأ الاختبار النهائي</button>
+          </div>
+        </div>
+
+        <div id="test-workspace" class="test-workspace hidden">
+          <div class="test-toolbar">
+            <div class="test-title-wrap">
+              <h3 id="active-test-title">الاختبار</h3>
+              <span id="active-test-progress" class="progress-text">0 / 40</span>
+            </div>
+            <div class="test-actions">
+              <label class="mode-toggle">
+                <span>الوضع:</span>
+                <select id="test-mode">
+                  <option value="practice">تدريب فوري (شرح مباشر)</option>
+                  <option value="exam">اختبار رسمي (النتيجة في النهاية)</option>
+                </select>
+              </label>
+              <span id="test-timer" class="timer-pill" title="الوقت المنقضي">⏱ 00:00</span>
+              <button id="reset-test-btn" class="btn btn-secondary">إعادة ضبط</button>
+              <button id="shuffle-test-btn" class="btn btn-secondary">إعادة بأسئلة وترتيب مختلف</button>
+            </div>
+          </div>
+
+          <div class="progress-bar-track">
+            <div id="progress-bar-fill" class="progress-bar-fill"></div>
+          </div>
+
+          <div id="result-banner" class="result-banner hidden"></div>
+
+          <div id="questions-list" class="questions-list"></div>
+
+          <div class="test-footer-actions">
+            <button id="submit-exam-btn" class="btn btn-success btn-lg">تصحيح الاختبار وعرض النتيجة (من 40)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>بالتوفيق والنجاح لجميع أبنائنا الطلاب 🌟 — مراجعة شاملة لمنهج Super Goal 3 (الوحدات 3 و4 و5 + التوسعة، الصفحات 22–57)</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="tests.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
